@@ -1,0 +1,86 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #222;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* Hero section (main content) */
+h1 {
+  font-size: 60px;
+  color: #00bcd4;
+  margin-top: 100px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-top: 10px;
+  color: #333;
+}
+
+p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 10px auto;
+  color: #555;
+}
+
+/* Add spacing between sections */
+br {
+  line-height: 2;
+}
+
+/* Optional button styling */
+button, .btn {
+  background-color: #00bcd4;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover, .btn:hover {
+  background-color: #0097a7;
+}
